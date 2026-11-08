@@ -26,3 +26,6 @@ legacy/*.fbx
 *.vrm
 .claude/
 .venv/
+
+# Capturas de tela pessoais
+assets/

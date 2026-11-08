@@ -74,3 +74,6 @@ docker compose up --build
 - Limpar o cache (sem `FLUSHDB`): `docker compose exec redis sh -c 'export REDISCLI_AUTH="$REDIS_PASSWORD"; redis-cli --scan | xargs -r -n 100 redis-cli unlink'`; ou, para zerar tudo: `docker compose stop redis`, `docker compose rm -f redis`, `docker volume rm libras-redis-data`.
 - Backup: o dado é regenerável; se quiser copiar, com o serviço parado copie `/data/appendonlydir` do volume (`docker cp` de um container parado do serviço). O conteúdo pode incluir texto derivado de frases enviadas ao modelo: trate como dado do usuário.
 - Estado: NÃO construído nem executado; só `docker compose config --quiet` (com senha de teste).
+
+## Licença
+Código sob licença MIT (`LICENSE`). A licença **não** cobre materiais de terceiros: o avatar Seed-san (VirtualCast, Inc., VRM Public License 1.0) não faz parte do repositório e segue os termos da própria licença; ver `docs/licencas.md`.
